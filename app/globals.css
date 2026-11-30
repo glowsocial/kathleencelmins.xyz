@@ -273,6 +273,12 @@ main{flex:1;width:100%}
 .page-title::after,.about-lead h1::after,.about-content h1::after{content:"";display:block;width:150px;height:15px;margin-top:0.35rem;background:var(--pop);-webkit-mask:var(--squiggle) no-repeat 0 0/100% 100%;mask:var(--squiggle) no-repeat 0 0/100% 100%}
 .page-description{font-size:var(--text-base);color:var(--ink-secondary);line-height:1.5;margin-bottom:0}
 .page-container > .posts-list{max-width:var(--max-read);margin:0 auto}
+.essay-collection{max-width:var(--max-read);margin:0 auto var(--space-xl)}
+.essay-collection h2{margin-top:0}
+.essay-collection li{margin-bottom:var(--space-md)}
+.essay-collection time{display:block}
+.essay-collection a{font-weight:700;text-decoration:underline}
+.essay-collection p{margin:0;color:var(--ink-secondary)}
 
 /* --- Archive --- */
 .page-container > :is(.back-link,.source-summary,.archive-stats,.archive-sources,.archive-pending){max-width:var(--max-read);margin-left:auto;margin-right:auto}
