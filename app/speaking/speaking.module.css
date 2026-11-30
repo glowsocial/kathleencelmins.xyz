@@ -1,0 +1,17 @@
+.example {
+  margin: var(--space-xl) 0;
+}
+
+.example video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.example figcaption {
+  margin-top: var(--space-sm);
+  color: var(--ink-secondary);
+  font: var(--text-sm)/1.5 var(--font-ui);
+}

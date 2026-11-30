@@ -19,6 +19,9 @@ export default function Header() {
               <Link href="/about">About</Link>
             </li>
             <li>
+              <Link href="/speaking">Speaking</Link>
+            </li>
+            <li>
               <Link href="/archive">Archive</Link>
             </li>
             <li>

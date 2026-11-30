@@ -52,6 +52,11 @@ export default function sitemap() {
       priority: 0.5,
     },
     {
+      url: `${baseUrl}/speaking`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/work-with-me`,
       lastModified: new Date(),
       changeFrequency: "monthly",
