@@ -15,7 +15,7 @@ export default function Home() {
           <Doodle name="sparkle" className="intro-sparkle intro-sparkle-big" />
           <Doodle name="sparkle" className="intro-sparkle intro-sparkle-small" />
           <h1 id="home-title">
-            Everything, <span className="home-title-script">in writing.</span>
+            Everything, <span className="home-title-line">in writing.</span>
           </h1>
           <Doodle name="squiggle" className="intro-squiggle" />
           <p className="home-hello">I&rsquo;m Kathleen.</p>

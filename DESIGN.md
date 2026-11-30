@@ -1,56 +1,52 @@
 ---
 name: "Kathleen Celmins"
-description: "A personal commonplace book with deep teal endpapers, her name in handwriting, and doodles in the margins."
+description: "A personal commonplace book with navy endpapers, Urbanist headings, and doodles in the margins."
 colors:
-  bg: "#F6FAF9"
-  bg-deep: "#E8F1F0"
-  endpaper: "#114B4F"
-  ink: "#1E3436"
-  ink-secondary: "#425A5B"
-  ink-muted: "#586D6E"
-  rule: "#D0DFDD"
-  accent: "#16676B"
-  accent-deep: "#0F4E52"
+  bg: "#F6F1EF"
+  bg-deep: "#ECE5E2"
+  endpaper: "#171F37"
+  ink: "#171F37"
+  ink-secondary: "#394058"
+  ink-muted: "#4A5062"
+  rule: "#CCC8C7"
+  accent: "#004AAC"
+  accent-deep: "#003983"
   on-accent: "#FFFFFF"
-  pop: "#D9486F"
-  gold: "#D99A1E"
-  wave-ink: "#A9CAC6"
-  highlight: "#F8CBD6"
-  bg-dark: "#122224"
-  bg-deep-dark: "#1A2E30"
-  endpaper-dark: "#0E3B3F"
-  ink-dark: "#E5EFED"
-  ink-secondary-dark: "#BACFCC"
-  ink-muted-dark: "#A1B8B5"
-  rule-dark: "#314B4D"
-  accent-dark: "#8FD0C7"
-  accent-deep-dark: "#BEE6E0"
-  on-accent-dark: "#122224"
-  pop-dark: "#F497AE"
-  gold-dark: "#E9C46A"
-  wave-ink-dark: "#43666A"
-  highlight-dark: "#6E3446"
+  pop: "#004AAC"
+  gold: "#171F37"
+  wave-ink: "#C4C6D1"
+  highlight: "#DAE6FC"
+  bg-dark: "#171F37"
+  bg-deep-dark: "#202A45"
+  endpaper-dark: "#10172A"
+  ink-dark: "#F6F1EF"
+  ink-secondary-dark: "#D7D9E1"
+  ink-muted-dark: "#B4BED4"
+  rule-dark: "#46516C"
+  accent-dark: "#A8C8FF"
+  accent-deep-dark: "#CDDFFF"
+  on-accent-dark: "#171F37"
+  pop-dark: "#A8C8FF"
+  gold-dark: "#F6F1EF"
+  wave-ink-dark: "#4C5877"
+  highlight-dark: "#34476D"
 typography:
-  script:
-    fontFamily: "Ms Madi, cursive"
-    fontWeight: 400
-    lineHeight: 1
   display:
-    fontFamily: "Source Serif 4, Iowan Old Style, Georgia, serif"
+    fontFamily: "Urbanist, sans-serif"
     fontSize: "2.75rem"
-    fontWeight: 400
+    fontWeight: 750
     lineHeight: 1.08
     letterSpacing: "-0.035em"
   headline:
-    fontFamily: "Source Serif 4, Iowan Old Style, Georgia, serif"
+    fontFamily: "Urbanist, sans-serif"
     fontSize: "clamp(2.125rem, 4vw, 3rem)"
-    fontWeight: 400
+    fontWeight: 750
     lineHeight: 1.12
     letterSpacing: "-0.025em"
   title:
-    fontFamily: "Source Serif 4, Iowan Old Style, Georgia, serif"
+    fontFamily: "Urbanist, sans-serif"
     fontSize: "1.875rem"
-    fontWeight: 400
+    fontWeight: 750
     lineHeight: 1.2
     letterSpacing: "-0.02em"
   body:
@@ -131,20 +127,11 @@ components:
 
 **Creative North Star: "A personal commonplace book"**
 
-Deep teal endpapers sit beside an off-white reading ground. Teal-black ink, open space, and serif titles give short notes and long essays the same care. Small sans-serif controls keep the writing easy to find.
-
-Dark mode uses a soft teal-black ground with pale text. Both themes keep the same page structure and quiet contrast.
-
-**Key Characteristics:**
-- Open post rows with fine rules.
-- Serif writing with small sans-serif controls.
-- Teal tones in both light and dark themes.
+Chalk is the page background. Glow Navy is the main text color. Ocean Blue marks actions and the Boomp squiggle before Kathleen’s name. The home introduction sits on navy with light text. Dark mode uses navy surfaces and a lighter blue accent.
 
 ## Colors
 
-The palette uses teal-tinted paper and teal-black ink, with a deep teal accent. The frontmatter holds the exact values.
-Changed from green to teal on 2026-10-23, at her request.
-The home page's endpaper column is a dark block in both themes, so `.home-intro` sets its own light ink, light-teal accent, and the lighter pink and gold, and everything inside it inherits them.
+The frontmatter lists the light and dark colors used by the site.
 
 ### Primary
 
@@ -160,9 +147,7 @@ The unsuffixed tokens are light values. Each `-dark` token replaces the same CSS
 
 ## Typography
 
-Source Serif 4 supplies writing titles and reading text. Inter supplies navigation, forms, dates, and article section headings. JetBrains Mono supplies code. The frontmatter gives each role's exact size, weight, line height, and tracking.
-
-The home display is regular weight. Article titles use a fluid size. Post titles are smaller than article titles. Reading text has a generous line height. Dates use tabular numbers. Headings elsewhere use the serif at weight 600. About text uses the serif at (1.125rem) with line height (1.65).
+Urbanist sets the site name, page and essay headings, and buttons. Source Serif 4 sets the reading text. Inter sets the navigation, forms and dates. JetBrains Mono sets code.
 
 ## Layout
 
@@ -180,21 +165,9 @@ The desktop home has two unequal columns. The endpaper column uses `minmax(19rem
 
 The design has no shadows. Paper color fields, open space, and hand-drawn wavy lines separate the page parts. Color transitions take (180ms) with `cubic-bezier(0.16, 1, 0.3, 1)`. The legacy entrance animation classes are inert.
 
-## Handwriting and doodles
+## Brand mark and doodles
 
-Added 2026-10-22 because the site still felt sterile. The script face (Ms Madi) sets her name in the header, "in writing." on the home page, "Recent writing", page titles, the article byline, and the footer tagline. Titles of posts and body text stay in the serif.
-
-Doodles are drawn by `app/components/Doodle.js` from the plain data in `app/components/doodles.js`: squiggle, sparkle, curlicue, cloud, arrow, heart, flower, spiral, sun, leaf, star, moon, plane and sprout. They are inline SVG, hidden from screen readers, and colored by role: `pop` (pink) for squiggles, the arrow, the curlicue, the plane and the heart; `gold` for sparkles; `accent` teal for leaves and stems. A path can carry its own tone (`pop`, `gold`, `leaf`, or `trail` for a dashed line), so one doodle can mix colors. Dividers (`hr`, post rows, byline, page headers, subscribe, article nav) use the `--wave` mask in `wave-ink`.
-Added 2026-10-23, the bolder pass:
-Every post has its own doodle, chosen by `doodleForPost` from a nine-doodle cycle counted from the oldest post, so a new post never changes an older post's doodle.
-Colors cycle gold, pink, teal.
-The doodle hangs in the left margin beside the title from 961px up, and sits beside the date below that; the essay byline carries the same doodle.
-A gold sparkle sits after her name in the header.
-Page titles (Writing, Archive, About) have a pink squiggle under them, from the `--squiggle` mask.
-The subscribe line has a paper plane with a dashed trail, and the footer heart is filled.
-On the home page a sprout grows from the foot of the teal column; the column's bottom padding is the sprout's height plus space, so the sticky intro never covers it, and phones hide it.
-
-The squiggle, arrow and curlicues draw themselves in once on load, and the sparkles twinkle. A post's doodle wiggles once on hover or keyboard focus. The sprout draws itself as it scrolls into view, in browsers that tie animation to scrolling (`animation-timeline: view()`); other browsers show it already drawn. All of it sits inside `prefers-reduced-motion: no-preference`, so a reader who turns motion off sees the finished drawings with no movement.
+The shared header pairs the Boomp squiggle with Kathleen’s name in Urbanist. Essay doodles and wavy dividers use the site palette. Each post keeps its assigned doodle. Motion follows the reader’s reduced-motion preference.
 
 ## Blog illustration character
 
@@ -206,11 +179,7 @@ Use the [character guide and approved reference](assets/characters/blog-lion/REA
 
 ## Share cards and icons
 
-Added 2026-10-23.
-Link previews come from `app/opengraph-image.js` (the site card: her name in script, "Everything, in writing.", her portrait) and `app/writing/[slug]/opengraph-image.js` (one card per essay: its title beside that essay's own doodle), both drawn at build time by `lib/og.js` on the deep teal.
-The fonts they use are saved in `assets/fonts/`, so a build never depends on reaching Google Fonts.
-Each essay and archive post sets its own share title, description and link through `lib/share.js`; without it a page would share as the home page.
-The tab icon (`app/icon.svg`) and the home-screen icon (`app/apple-icon.png`) are her script K, from the Ms Madi outline, in cream on deep teal with a gold sparkle.
+The site and essay share cards use Urbanist, the Boomp mark and the site palette. The site card includes Kathleen’s portrait. Essay cards keep their titles and doodles. The tab and home-screen icons use the Boomp mark in Ocean Blue on Chalk.
 
 ## Shapes
 
@@ -224,7 +193,7 @@ A post with `layout: gift-guide` uses a 1120px page and a 176px section navigati
 
 ### Buttons
 
-Primary buttons use the accent ground and on-accent text. Hover uses the deeper accent. Secondary buttons use clear grounds, ink text, and a rule border that changes to ink on hover. Both use weight (600) and the small UI type size. Small buttons use the label size and padding (0.4rem 0.8rem).
+Primary buttons use the accent ground and on-accent text. Hover uses the deeper accent. Secondary buttons use clear grounds, ink text, and a rule border that changes to ink on hover. Both use Urbanist at weight 750. Small buttons use the label size and padding (0.4rem 0.8rem).
 
 ### Email field
 
@@ -236,18 +205,18 @@ The name and navigation share a slim bar with a bottom rule. Links use support i
 
 ### Post rows
 
-Each complete entry is one link. The serif title sits above the excerpt and small date. Hover changes the title to accent. Hover and keyboard focus underline it. The row uses a bottom rule and no shadow.
+Each complete entry is one link. The Urbanist title sits above the excerpt and small date. Hover changes the title to accent. Hover and keyboard focus underline it. The row uses a bottom rule and no shadow.
 
 **The Open Page Rule.** Separate post entries with space and a fine bottom rule. Keep each entry on the reading ground.
 
 ### Archive pages
 
 The archive index, each blog's page and each recovered post sit in the same reading column as the essays.
-On a blog's page, each post's number hangs in the left margin in pink script from 961px up, and sits above the date below that.
+On a blog's page, each post's number hangs in the left margin in Ocean Blue Urbanist from 961px up, and sits above the date below that.
 
 ### Subscription
 
-A top rule and space mark the form after the home feed. The heading is regular serif type at (1.5rem) with line height (1.35). Fine print uses the label role. The hidden subscription kicker is not a visible design element.
+A top rule and space mark the form after the home feed. The heading is Urbanist at (1.5rem) with line height (1.35). Fine print uses the label role. The hidden subscription kicker is not a visible design element.
 
 ### Focus and skip link
 
@@ -257,11 +226,11 @@ Keyboard focus uses an accent outline (2px) with an offset (3px). The skip link 
 
 ### Do:
 - Do use the theme color roles for text, grounds, rules, and controls.
-- Do keep serif titles and reading text distinct from sans-serif controls.
+- Use Urbanist for titles and Source Serif 4 for reading.
 - Do preserve visible keyboard focus and the full mobile navigation.
 
 ### Don't:
 - Don't box the post feed into raised cards.
 - Don't add motion outside the doodles, and keep every doodle animation inside the reduced-motion guard.
-- Don't set post titles or body text in the script face; it is for names and labels.
+- Use the same Urbanist name and Boomp mark on every page.
 - Don't place the subscription form before the writing on the home page.

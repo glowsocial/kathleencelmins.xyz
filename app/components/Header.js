@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Doodle from "./Doodle";
+import BoompMark from "./BoompMark";
 import ThemeToggle from "./ThemeToggle";
 
 export default function Header() {
@@ -7,8 +7,8 @@ export default function Header() {
     <header className="site-header">
       <div className="site-header-inner">
         <Link href="/" className="site-name">
+          <BoompMark className="site-mark" />
           Kathleen Celmins
-          <Doodle name="sparkle" className="name-sparkle" />
         </Link>
         <nav aria-label="Main navigation">
           <ul className="site-nav">

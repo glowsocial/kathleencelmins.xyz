@@ -13,7 +13,7 @@ export const metadata = {
 export default function SpeakingPage() {
   return (
     <article className="read-container about-content">
-      <h1>{title}</h1>
+      <h1>Build a <span className={styles.keepTogether}>One-Person</span> Marketing Team with AI</h1>
       <p className="manifesto-text">
         When you run the business and write the marketing, a first draft helps.
         But how do you know you can use it? In this workshop I show owners how

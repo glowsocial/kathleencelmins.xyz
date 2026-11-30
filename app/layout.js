@@ -1,4 +1,5 @@
-import { Inter, JetBrains_Mono, Ms_Madi, Source_Serif_4 } from "next/font/google";
+import { Inter, JetBrains_Mono, Source_Serif_4 } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -24,10 +25,10 @@ const serif = Source_Serif_4({
   display: "swap",
 });
 
-const script = Ms_Madi({
-  subsets: ["latin"],
-  variable: "--font-script",
-  weight: "400",
+const urbanist = localFont({
+  src: "../assets/fonts/urbanist-variable.woff2",
+  variable: "--font-urbanist",
+  weight: "100 900",
   display: "swap",
 });
 
@@ -64,7 +65,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${inter.variable} ${jetbrains.variable} ${serif.variable} ${script.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${inter.variable} ${jetbrains.variable} ${serif.variable} ${urbanist.variable}`} suppressHydrationWarning>
       <body>
         <script
           dangerouslySetInnerHTML={{

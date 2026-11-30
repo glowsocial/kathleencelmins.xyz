@@ -1,5 +1,3 @@
-# Fonts for the link-preview cards
+# Site fonts
 
-`lib/og.js` draws the share cards with these, so a build never has to reach Google Fonts.
-They are the site's own three typefaces, as WOFF files from Fontsource (latin subset).
-All three are under the SIL Open Font License 1.1: Ms Madi (Robert Leuschke), Source Serif 4 (Adobe), Inter (Rasmus Andersson).
+The site loads the variable Urbanist font for headings and buttons. The share cards use the static Urbanist font with Source Serif 4 and Inter. The Urbanist files come from the Boomp brand assets. Their license is in `urbanist-OFL.txt`.

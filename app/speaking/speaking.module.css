@@ -15,3 +15,7 @@
   color: var(--ink-secondary);
   font: var(--text-sm)/1.5 var(--font-ui);
 }
+
+.keepTogether {
+  white-space: nowrap;
+}
