@@ -189,7 +189,7 @@ But the main one is that in about a month, I’m having a second daughter, which
 
 I want to give myself grace and time to discover my family’s “new normal” and I don’t know how long that will take.
 
-2018 was a big year. I left my previous company, moved from a city I loved to a city where I’m an outsider and a stranger, and got pregnant. More about 2018 [here](https://kathleencelmins.com/2018-in-review/) on my personal blog.
+2018 was a big year. I left my previous company, moved from a city I loved to a city where I’m an outsider and a stranger, and got pregnant. More about 2018 [here](/archive/kathleencelmins-com/2018-in-review) on my personal blog.
 
 2019 is going to be big, too. I get to meet this new human! I get to discover what it’s like to grow a business into its second year! I get to help all kinds of entrepreneurs reach their goals!
 
