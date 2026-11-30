@@ -4,7 +4,7 @@ import {
   getArchivePostBySlug,
   getArchiveStaticParams,
 } from "@/lib/archive";
-import { markdownToHtml } from "@/lib/markdown";
+import { renderArchiveEssay } from "@/lib/archive-passages";
 import { shareMetadata } from "@/lib/share";
 
 export function generateStaticParams() {
@@ -29,7 +29,7 @@ export default async function ArchivePostPage({ params }) {
   const post = getArchivePostBySlug(source, slug);
   if (!post) notFound();
 
-  const contentHtml = markdownToHtml(post.content);
+  const { html: contentHtml } = renderArchiveEssay(post.content);
   const formattedDate = post.date
     ? new Date(post.date).toLocaleDateString("en-US", {
         timeZone: "UTC",
