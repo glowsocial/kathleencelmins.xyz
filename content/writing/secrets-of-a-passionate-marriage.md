@@ -6,57 +6,23 @@ description: "Cliff notes on David Schnarch's Secrets of a Passionate Marriage: 
 
 ![The golden lion offers a pink flower across a candlelit dinner table set for two.](/images/writing/secrets-of-a-passionate-marriage.webp)
 
-These are my cliff notes on [*Secrets of a Passionate Marriage*](https://www.soundstrue.com/products/secrets-of-a-passionate-marriage), an audio program by David Schnarch. He was a psychologist and sex therapist. The program covers the same ground as his book *Passionate Marriage*.
+## Why this stuck with me
 
-## My takeaways
+This felt like the answer to being a person in the world, not just a person in a marriage. Be awake to who you are. Most marriages can be saved when this is the root.
 
-- Be awake to who you are.
-- That feels like a bigger conclusion than intimacy.
-- He notes that most marriages can be saved if this is the root.
-- Give in. Real change happens when we stop trying to control.
+## What to remember
 
-## The big idea
+- **People-growing machine:** close relationships are meant to make you grow up.
+- **Self-soothe:** calm yourself. Don't need anyone's approval to feel okay.
+- **Close but still yourself:** you can be near people without losing yourself.
+- **Known, not approved:** being seen matters more than being liked.
+- **Stay steady:** don't match someone else's mood.
+- **Gridlock:** stop waiting for others to change first. Work on your part.
+- **Edge of your comfort zone:** that's where growth happens.
+- **Give in:** change starts when you stop trying to control.
 
-- A committed relationship pushes you to grow up. Schnarch calls it a "people-growing machine."
-- The hard stretches in a marriage are normal. That is where the growth happens.
-- How a couple has sex is a picture of the whole relationship.
+## In the marriage
 
-## Differentiation
-
-- Differentiation is the ability to stay close to your partner and still be your own person.
-- The more you have, the more closeness you can handle without losing yourself.
-- Low differentiation sounds like "I'm okay only if you think I'm okay."
-
-## Two kinds of intimacy
-
-- Other-validated intimacy: you share something and need your partner to accept it or agree.
-- Self-validated intimacy: you let your partner know you, and you steady yourself whatever they think.
-- If you need approval first, you limit what you are willing to show.
-- The goal is to be known, not to be validated.
-
-## Emotional gridlock
-
-- Gridlock is when each partner waits for the other to change first.
-- Each person feels their sense of self is at stake, so neither one moves.
-- Schnarch says gridlock is a normal stage, not a sign the marriage is failing.
-- The way out is to work on your own half instead of waiting for your partner.
-
-## Holding onto yourself
-
-Schnarch names four "points of balance":
-
-- **A solid, flexible self:** know what you value, and change only when you decide to.
-- **A quiet mind and calm heart:** soothe your own anxiety instead of asking your partner to do it.
-- **Grounded responding:** stay steady when your partner overreacts.
-- **Meaningful endurance:** put up with discomfort when it helps you grow.
-
-## Sex
-
-- Sexual potential grows with maturity. Many people have better sex in midlife than when they were young.
-- Sex is a kind of communication. A kiss, or a head turned away, carries a message.
-- What goes on in your head during sex matters as much as technique.
-
-## Two exercises
-
-- **Hugging till relaxed:** stand on your own two feet, hold each other, and calm yourself until you relax. Most people feel anxious within a few seconds.
-- **Eyes open:** keep your eyes open during sex, so your partner can see you and you can see them.
+- **90/10:** sex is 10% of a relationship when it's going well, and 90% when it's not.
+- Sex grows as you grow. Where your head is matters more than technique.
+- Two practices: hug till relaxed, and eyes open.
