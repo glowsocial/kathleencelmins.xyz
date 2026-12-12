@@ -8,6 +8,13 @@ description: "Cliff notes on David Schnarch's Secrets of a Passionate Marriage: 
 
 These are my cliff notes on [*Secrets of a Passionate Marriage*](https://www.soundstrue.com/products/secrets-of-a-passionate-marriage), an audio program by David Schnarch. He was a psychologist and sex therapist. The program covers the same ground as his book *Passionate Marriage*.
 
+## My takeaways
+
+- Be awake to who you are.
+- That feels like a bigger conclusion than intimacy.
+- He notes that most marriages can be saved if this is the root.
+- Give in. Real change happens when we stop trying to control.
+
 ## The big idea
 
 - A committed relationship pushes you to grow up. Schnarch calls it a "people-growing machine."
