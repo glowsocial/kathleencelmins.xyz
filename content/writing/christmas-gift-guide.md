@@ -271,37 +271,77 @@ My oldest saw this kit at Costco and lit up. "Maybe put it on your list," I told
 
 Since I am making a list anyway.
 
-### Escapade Gourmande Grand Cru
+### Freshwater pearl drop earrings
 
-<div class="gift-media"><a class="gift-photo" href="https://www.luckyscent.com/products/escapade-gourmande-grand-cru-by-maison-mataha" target="_blank" rel="noopener noreferrer"><img src="https://maisonmataha.com/cdn/shop/files/4_2_61b464a8-6f6e-46f9-821c-b29475fbfbf3.jpg?v=1791373740&amp;width=1200" alt="Escapade Gourmande Grand Cru" width="360" height="300" loading="lazy" decoding="async" /></a></div>
+<div class="gift-media"><a class="gift-photo" href="https://www.quince.com/women/freshwater-cultured-pearl-sculptural-drop-earrings" target="_blank" rel="noopener noreferrer"><img src="https://images.quince.com/2R2f727W3VwVAInRkerBK0/3b4006a58381625246e1ad6a0445a6fd/W-EARR-190-GV_079_EDITED.jpg?fm=webP&amp;q=90&amp;w=1600" alt="Quince freshwater pearl sculptural drop earrings" width="512" height="640" loading="lazy" decoding="async" /></a></div>
 
-A few years ago, I had Escapade Gourmande and loved it. I've heard the hype about this one and would be willing to get a full bottle since it's not exactly a blind buy. But perhaps a sample would be a better idea.
+**Wish list.** The sculptural drop ones.
 
-<a class="shop-link" href="https://www.luckyscent.com/products/escapade-gourmande-grand-cru-by-maison-mataha" target="_blank" rel="noopener noreferrer">View at Luckyscent<span aria-hidden="true"> →</span></a>
+<a class="shop-link" href="https://www.quince.com/women/freshwater-cultured-pearl-sculptural-drop-earrings" target="_blank" rel="noopener noreferrer">View at Quince<span aria-hidden="true"> →</span></a>
 
-### Outdoor slippers
+### Small gold hoops
 
-<div class="gift-media"><a class="gift-photo" href="https://www.amazon.com/dp/B01N3A6V3O?tag=kathleencelmins-20" target="_blank" rel="sponsored noopener noreferrer"><img src="/images/gifts/ugg-tasman-ii-chestnut.webp" alt="UGG Tasman II slippers in Chestnut" width="512" height="258" loading="lazy" decoding="async" /></a></div>
+<div class="gift-media"><a class="gift-photo" href="https://www.quince.com/women/14k-gold-hinged-hoops?color=yellow-gold" target="_blank" rel="noopener noreferrer"><img src="https://images.quince.com/39XNTIZIRTy8Sit2coEotr/cdc23a3b0de9090449e0dba2fc4a768d/W-EARR-176-YG12-STACK.jpg?fm=webP&amp;q=90&amp;w=1600" alt="Quince 14K gold classic hoops" width="512" height="640" loading="lazy" decoding="async" /></a></div>
 
-**Wish list.** The pair I have in mind comes in kids’ sizing.
+**Wish list.** The small 12mm size, in yellow gold.
 
-<a class="shop-link" href="https://www.amazon.com/dp/B01N3A6V3O?tag=kathleencelmins-20" target="_blank" rel="sponsored noopener noreferrer">buy now<span aria-hidden="true"> →</span></a>
+<a class="shop-link" href="https://www.quince.com/women/14k-gold-hinged-hoops?color=yellow-gold" target="_blank" rel="noopener noreferrer">View at Quince<span aria-hidden="true"> →</span></a>
 
-### Ruti On the Loose work pants
+### Sézane Mia jacket
 
-<div class="gift-media"><a class="gift-photo" href="https://ruti.com/products/the-on-the-loose-work-pants-deep-sea?variant=52601119867247" target="_blank" rel="noopener noreferrer"><img src="/images/gifts/ruti-on-the-loose-deep-sea.webp" alt="Ruti On the Loose work pants in Deep Sea" width="512" height="769" loading="lazy" decoding="async" /></a></div>
+<div class="gift-media"><a class="gift-photo" href="https://www.sezane.com/us-en/product/mia-jacket/navy" target="_blank" rel="noopener noreferrer"><img src="https://media.sezane.com/image/upload/c_fill,d_placeholder_dark.png,fl_progressive:semi,h_816,q_auto:best,w_582/xn8htu0azsdfzjig0wxp.jpg" alt="Sézane Mia jacket in navy" width="512" height="718" loading="lazy" decoding="async" /></a></div>
 
-**Wish list.** In Deep Sea.
+**Wish list.** In navy.
 
-<a class="shop-link" href="https://ruti.com/products/the-on-the-loose-work-pants-deep-sea?variant=52601119867247" target="_blank" rel="noopener noreferrer">View at Ruti<span aria-hidden="true"> →</span></a>
+<a class="shop-link" href="https://www.sezane.com/us-en/product/mia-jacket/navy" target="_blank" rel="noopener noreferrer">View at Sézane<span aria-hidden="true"> →</span></a>
 
-### Jamón ibérico
+### Sézane Thais jacket
 
-<div class="gift-media"><a class="gift-photo" href="https://www.costco.com/p/-/covapjamon-iberico-bellota-ham-leg-with-stand-and-knife-154-lbs/100519895" target="_blank" rel="noopener noreferrer"><img src="/images/gifts/covap-jamon-iberico.webp" alt="Covap jamón ibérico ham leg with stand and knife" width="512" height="512" loading="lazy" decoding="async" /></a></div>
+<div class="gift-media"><a class="gift-photo" href="https://www.sezane.com/us-en/product/thais-jacket/black" target="_blank" rel="noopener noreferrer"><img src="https://media.sezane.com/image/upload/c_fill,d_placeholder_dark.png,fl_progressive:semi,h_816,q_auto:best,w_582/zotuwfy1vwazajicyfas.jpg" alt="Sézane Thais knit jacket in black" width="512" height="718" loading="lazy" decoding="async" /></a></div>
 
-**Wish list.** From Costco.
+**Wish list.** In black. A short knit jacket.
 
-<a class="shop-link" href="https://www.costco.com/p/-/covapjamon-iberico-bellota-ham-leg-with-stand-and-knife-154-lbs/100519895" target="_blank" rel="noopener noreferrer">View at Costco<span aria-hidden="true"> →</span></a>
+<a class="shop-link" href="https://www.sezane.com/us-en/product/thais-jacket/black" target="_blank" rel="noopener noreferrer">View at Sézane<span aria-hidden="true"> →</span></a>
+
+### Sézane Marion jacket
+
+<div class="gift-media"><a class="gift-photo" href="https://www.sezane.com/us-en/product/marion-jacket/dark-blue" target="_blank" rel="noopener noreferrer"><img src="https://media.sezane.com/image/upload/c_fill,d_placeholder_dark.png,fl_progressive:semi,h_816,q_auto:best,w_582/ix0wv2nwgbyojgw7z1ng.jpg" alt="Sézane Marion denim jacket with a corduroy collar" width="512" height="718" loading="lazy" decoding="async" /></a></div>
+
+**Wish list.** In dark blue denim, with the corduroy collar.
+
+<a class="shop-link" href="https://www.sezane.com/us-en/product/marion-jacket/dark-blue" target="_blank" rel="noopener noreferrer">View at Sézane<span aria-hidden="true"> →</span></a>
+
+### Sézane Marialys jacket
+
+<div class="gift-media"><a class="gift-photo" href="https://www.sezane.com/us-en/product/marialys-jacket/black" target="_blank" rel="noopener noreferrer"><img src="https://media.sezane.com/image/upload/c_fill,d_placeholder_dark.png,fl_progressive:semi,h_816,q_auto:best,w_582/ddhwtacrddfvur9wi1n9.jpg" alt="Sézane Marialys velvet jacket in black" width="512" height="718" loading="lazy" decoding="async" /></a></div>
+
+**Wish list.** In black velvet.
+
+<a class="shop-link" href="https://www.sezane.com/us-en/product/marialys-jacket/black" target="_blank" rel="noopener noreferrer">View at Sézane<span aria-hidden="true"> →</span></a>
+
+### Sézane Valentin ballet flats
+
+<div class="gift-media"><a class="gift-photo" href="https://www.sezane.com/us-en/product/valentin-low-ballet-flats/black" target="_blank" rel="noopener noreferrer"><img src="https://media.sezane.com/image/upload/c_fill,d_placeholder_dark.png,fl_progressive:semi,h_816,q_auto:best,w_582/lmaof97dne2fi3r3dnve.jpg" alt="Sézane Valentin low ballet flats in black suede" width="512" height="718" loading="lazy" decoding="async" /></a></div>
+
+**Wish list.** In black suede.
+
+<a class="shop-link" href="https://www.sezane.com/us-en/product/valentin-low-ballet-flats/black" target="_blank" rel="noopener noreferrer">View at Sézane<span aria-hidden="true"> →</span></a>
+
+### Margaux Demi flats
+
+<div class="gift-media"><a class="gift-photo" href="https://margauxny.com/products/the-demi-black" target="_blank" rel="noopener noreferrer"><img src="https://cdn.shopify.com/s/files/1/1342/4137/files/demi-black-nappa-profile_c386be84-9577-4603-a700-49a18b06ae10.jpg?v=1782408902" alt="Margaux Demi ballet flat in black nappa leather" width="512" height="512" loading="lazy" decoding="async" /></a></div>
+
+**Wish list.** In black nappa leather.
+
+<a class="shop-link" href="https://margauxny.com/products/the-demi-black" target="_blank" rel="noopener noreferrer">View at Margaux<span aria-hidden="true"> →</span></a>
+
+### Quince square toe ballet flats
+
+<div class="gift-media"><a class="gift-photo" href="https://www.quince.com/women/italian-leather-square-toe-ballet-flat?color=black" target="_blank" rel="noopener noreferrer"><img src="https://images.quince.com/tttGVGOiW2ydcRRRs84Nu/d5426c31d7e5dd48b4333cdebb1cb317/F-M--3-BLA-148_EDITED.jpg?fm=webP&amp;q=90&amp;w=1600" alt="Quince Italian leather square toe ballet flat in black" width="512" height="640" loading="lazy" decoding="async" /></a></div>
+
+**Wish list.** In black leather.
+
+<a class="shop-link" href="https://www.quince.com/women/italian-leather-square-toe-ballet-flat?color=black" target="_blank" rel="noopener noreferrer">View at Quince<span aria-hidden="true"> →</span></a>
 
 ---
 
