@@ -1,89 +1,55 @@
 ---
 title: "Book Report: Secrets of a Passionate Marriage"
 date: 2026-12-12
-description: "What a dinner reservation, a kiss and a long hug have to do with intimacy in David Schnarch's Secrets of a Passionate Marriage."
+description: "Cliff notes on David Schnarch's Secrets of a Passionate Marriage: differentiation, emotional gridlock, holding onto yourself and two exercises."
 ---
 
 ![The golden lion offers a pink flower across a candlelit dinner table set for two.](/images/writing/secrets-of-a-passionate-marriage.webp)
 
-I just finished [*Secrets of a Passionate Marriage* by David Schnarch](https://www.soundstrue.com/products/secrets-of-a-passionate-marriage), and I want to write down the parts I want to remember while I can still remember them.
+These are my cliff notes on [*Secrets of a Passionate Marriage*](https://www.soundstrue.com/products/secrets-of-a-passionate-marriage), an audio program by David Schnarch. He was a psychologist and sex therapist. The program covers the same ground as his book *Passionate Marriage*.
 
-In the interest of having this be a book report, I'm going to make up a couple and send them out to dinner.
+## The big idea
 
-## Who made the reservation?
+- A committed relationship pushes you to grow up. Schnarch calls it a "people-growing machine."
+- The hard stretches in a marriage are normal. That is where the growth happens.
+- How a couple has sex is a picture of the whole relationship.
 
-Imagine that every time you and your husband go out, you're the one who figures out where you're going, makes the reservation and finds somebody to watch the kids.
+## Differentiation
 
-You'd love it if, just once, he'd plan a date.
+- Differentiation is the ability to stay close to your partner and still be your own person.
+- The more you have, the more closeness you can handle without losing yourself.
+- Low differentiation sounds like "I'm okay only if you think I'm okay."
 
-So you tell him. He says, “Sure. Where do you want to go?”
+## Two kinds of intimacy
 
-And now you're irritated with this perfectly nice man who has agreed to do exactly what you asked him to do and would like to take you to a restaurant you like.
+- Other-validated intimacy: you share something and need your partner to accept it or agree.
+- Self-validated intimacy: you let your partner know you, and you steady yourself whatever they think.
+- If you need approval first, you limit what you are willing to show.
+- The goal is to be known, not to be validated.
 
-You can see where this is going. By the time you've answered all his questions, you've planned another date.
+## Emotional gridlock
 
-But let's say he figures the whole thing out on his own. You get to the restaurant. It's lovely. And there's still this little part of you that thinks, *Well, he only did it because I asked him to.*
+- Gridlock is when each partner waits for the other to change first.
+- Each person feels their sense of self is at stake, so neither one moves.
+- Schnarch says gridlock is a normal stage, not a sign the marriage is failing.
+- The way out is to work on your own half instead of waiting for your partner.
 
-Good grief. How was he going to get that one right?
+## Holding onto yourself
 
-It turns out there are two things you want. You'd like an evening off from figuring out all the details. You'd also like to find out that sometime in the middle of an ordinary Tuesday, while he was off doing whatever he does on Tuesdays, he thought about you and decided he'd like to take you out.
+Schnarch names four "points of balance":
 
-One of those things is considerably easier to ask for than the other.
+- **A solid, flexible self:** know what you value, and change only when you decide to.
+- **A quiet mind and calm heart:** soothe your own anxiety instead of asking your partner to do it.
+- **Grounded responding:** stay steady when your partner overreacts.
+- **Meaningful endurance:** put up with discomfort when it helps you grow.
 
-## How much do you want somebody to know you?
+## Sex
 
-Schnarch has a term for the ability to be close to somebody and still have a pretty good handle on who you are and what you want. He calls it *differentiation*.
+- Sexual potential grows with maturity. Many people have better sex in midlife than when they were young.
+- Sex is a kind of communication. A kiss, or a head turned away, carries a message.
+- What goes on in your head during sex matters as much as technique.
 
-I think it's funny how easy it is to see the appeal of this idea when you're the one doing the differentiating. Of course I'd like to be able to say exactly what I think to the person I love most in the world.
+## Two exercises
 
-Oh. He gets to do it, too.
-
-And what if his experience of the very same evening is that he spent all week looking forward to taking you out and most of dinner trying to figure out why you were disappointed in him?
-
-Now you know something about each other that you didn't know when you sat down. And you were probably having a much nicer time five minutes ago.
-
-That's the part of [Schnarch's explanation of intimacy](https://www.crucible4points.com/interview-with-dr-david-schnarch-for-thirdage-com/) I want to remember. It's possible to feel closer to somebody because they understand you and agree with you. It's also possible to let somebody know you a little better and feel terribly exposed while you wait to hear what they think.
-
-If I need to know ahead of time that you're going to like what I have to say, that cuts way down on the number of things I'm willing to tell you.
-
-## What happens when you both wait?
-
-Back at dinner, she's waiting for him to take the initiative so she can quit telling him what to do. He's waiting for some indication that she'll be happy with whatever he plans before he sticks his neck out again.
-
-They could be at this for years.
-
-Schnarch calls this *emotional gridlock*. Each person has a very good explanation for what the other person could do to fix it.
-
-The uncomfortable question is, what can I do about my half of this if you're going to keep right on doing what you've been doing?
-
-She could tell him how much it means to her to feel wanted. That's a much bigger risk than asking him to call a babysitter. He could tell her how much it hurt to put all that thought into an evening and go home feeling like he'd flunked a test.
-
-Either one of them can go first.
-
-## There is quite a bit of sex in this book
-
-At some point, given the title, I suppose we ought to let these people go home.
-
-In [an essay about his work](https://www.crucible4points.com/passionate-marriage-forever-an-oxymoron/), Schnarch describes a couple named Betty and Donald. Betty says Donald doesn't know how to kiss her. Donald says it's been ages since she's let him try. When he goes to kiss her, she turns her head and he gets her cheek.
-
-Betty says they have a terrible time communicating.
-
-And yet Donald can tell Schnarch exactly what Betty means when she turns her head.
-
-He knows she's trying to get sex over with. She knows how he'll act if she turns him down. They've gotten awfully good at reading each other. Imagine how different a kiss would feel if both of them were curious about how the other person was going to kiss them back.
-
-That's where Schnarch makes the connection between how well you can tolerate somebody knowing you and how much fun you can have in bed. Even after years together, there's still the possibility of surprise. How much of what goes through your head during sex have you ever shared with the person who's right there with you?
-
-## The hug
-
-One of Schnarch's exercises is to hug each other until you relax.
-
-You each stand on your own two feet. Put your arms around each other. Get comfortable. Pay attention to what happens to you while you're standing there.
-
-Are you holding your breath? Are you trying to figure out if the other person is ready to be done hugging? How much of your attention is available to enjoy the hug if you're busy trying to determine whether you're giving a satisfactory hug?
-
-I like that you could get so much of a book about marriage into one hug.
-
-And I keep coming back to the reservation. You could go out to dinner every Friday for the next twenty years and have a lovely time and never once say the thing that would have told the other person the most about you.
-
-*I love finding out you were thinking about me when I wasn't there.*
+- **Hugging till relaxed:** stand on your own two feet, hold each other, and calm yourself until you relax. Most people feel anxious within a few seconds.
+- **Eyes open:** keep your eyes open during sex, so your partner can see you and you can see them.
