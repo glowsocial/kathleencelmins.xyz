@@ -1,7 +1,7 @@
 ---
 title: "Book Report: Secrets of a Passionate Marriage"
 date: 2026-12-12
-description: "Cliff notes on David Schnarch's Secrets of a Passionate Marriage: differentiation, emotional gridlock, holding onto yourself and two exercises."
+description: "My notes on Schnarch: be awake to who you are."
 ---
 
 ![The golden lion offers a pink flower across a candlelit dinner table set for two.](/images/writing/secrets-of-a-passionate-marriage.webp)
